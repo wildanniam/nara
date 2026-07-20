@@ -214,7 +214,6 @@ Below is the Nara Wallet sequence diagram illustrating the flow for the Buy Cryp
 | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
 | ![Image 1](https://raw.githubusercontent.com/gaskeunbang/nara/refs/heads/main/docs/images/welcome.png) | ![Image 2](https://raw.githubusercontent.com/gaskeunbang/nara/refs/heads/main/docs/images/analyze.png) |
 
-Sip, aku bikin versi **Complex Features** dan **Challenges** khusus Nara Wallet biar match sama style yang kamu kasih tadi:
 
 ---
 
@@ -279,7 +278,7 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 ## 🍀 Our Teams
 
 - Aaron Joseph Karel Daimbani (Blockchain Developer)
-- Arvin Taoran Anthaq (AI Agent Developer)
+- Wildan Syukri Niam (AI Agent Developer)
 - Tiyas Insania Dhikananda (UI/UX Designer)
 - Muhammad Fajar Mufid (Digital Business)
 - Farrel Haykal Al Giffari (Frontend Developer)
